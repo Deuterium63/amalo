@@ -1,0 +1,187 @@
+<!doctype html>
+<html lang="uk" class="no-js">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+
+  <!-- Прибираємо клас no-js, якщо JavaScript увімкнено (потрібно для згортання галереї) -->
+  <script>document.documentElement.classList.replace('no-js', 'js');</script>
+
+  <!-- ===== SEO ===== -->
+  <title>Amalo Tattoo — тату-майстер Влас, Львів</title>
+  <meta name="description" content="Amalo Tattoo — тату-студія у Львові. Портфоліо робіт майстра Власа з вищою художньою освітою. Запис через Telegram або Instagram.">
+  <meta name="theme-color" content="#0a0a0a">
+
+  <!-- Open Graph: прев'ю, коли посиланням діляться в соцмережах/месенджерах -->
+  <meta property="og:type" content="website">
+  <meta property="og:locale" content="uk_UA">
+  <meta property="og:title" content="Amalo Tattoo — тату-майстер Влас, Львів">
+  <meta property="og:description" content="Портфоліо робіт та запис через Telegram або Instagram.">
+  <!-- TODO: після деплою замінити на повну адресу (https://...) та на JPG/PNG 1200×630 — SVG підтримується не всюди -->
+  <meta property="og:image" content="img/og-cover.svg">
+
+  <!-- ===== Шрифт для заголовків (Oswald, Google Fonts) ===== -->
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Oswald:wght@500;700&display=swap">
+
+  <link rel="stylesheet" href="css/style.css">
+</head>
+<body>
+  <!-- Посилання для користувачів клавіатури: одразу перейти до змісту -->
+  <a class="skip-link" href="#main">Перейти до змісту</a>
+
+  <!-- ===================== ШАПКА ===================== -->
+  <header class="site-header">
+    <div class="container header-inner">
+      <a class="logo" href="#top" aria-label="Amalo Tattoo — на початок сторінки">AMALO</a>
+
+      <button class="nav-toggle" type="button" aria-expanded="false" aria-controls="site-nav">
+        <span class="visually-hidden">Меню</span>
+        <span class="nav-toggle-bar" aria-hidden="true"></span>
+      </button>
+
+      <nav id="site-nav" class="site-nav" aria-label="Головне меню">
+        <ul>
+          <li><a href="#about">Майстер</a></li>
+          <li><a href="#works">Роботи</a></li>
+          <li><a href="#contact">Запис</a></li>
+        </ul>
+      </nav>
+    </div>
+  </header>
+
+  <main id="main">
+    <!-- ===================== HERO ===================== -->
+    <section class="hero" id="top">
+      <div class="container">
+        <p class="hero-kicker">Львів</p>
+        <h1 class="hero-title">Amalo <span class="accent">Tattoo</span></h1>
+        <!-- ЗАГЛУШКА: слоган. Замініть на власний текст -->
+        <p class="hero-tagline">[ЗАГЛУШКА: короткий слоган студії]</p>
+        <a class="btn btn-primary" href="#contact">Записатися</a>
+      </div>
+    </section>
+
+    <!-- ===================== МАЙСТЕР ===================== -->
+    <section class="section" id="about" aria-labelledby="about-title">
+      <div class="container">
+        <h2 class="section-title" id="about-title">Майстер</h2>
+        <div class="about-text">
+          <p class="lead">Влас — тату-майстер з вищою художньою освітою.</p>
+          <!-- ЗАГЛУШКА: біографію надасть майстер. Не вигадувати деталей -->
+          <p>[ЗАГЛУШКА: біографія — досвід, стиль, підхід до роботи]</p>
+        </div>
+      </div>
+    </section>
+
+    <!-- ===================== ГАЛЕРЕЯ ===================== -->
+    <section class="section" id="works" aria-labelledby="works-title">
+      <div class="container">
+        <h2 class="section-title" id="works-title">Роботи</h2>
+
+        <!-- Кнопка згортання/розгортання. Тексти беруться з data-атрибутів (зручно для перекладу) -->
+        <button class="btn btn-outline gallery-toggle" type="button"
+                aria-expanded="false" aria-controls="gallery"
+                data-label-open="Показати роботи" data-label-close="Сховати роботи">
+          Показати роботи
+        </button>
+
+        <!--
+          Як додати фото: покладіть файл у img/gallery/ і скопіюйте блок <li>.
+          href — повнорозмірне фото, src — мініатюра (можна той самий файл).
+          Обов'язково вкажіть alt (опис роботи) та width/height (пропорції фото).
+        -->
+        <ul class="gallery" id="gallery">
+          <li><a class="gallery-item" href="img/gallery/work-1.svg"><img src="img/gallery/work-1.svg" alt="Татуювання — робота Власа (заглушка 1)" width="800" height="1000" loading="lazy" decoding="async"></a></li>
+          <li><a class="gallery-item" href="img/gallery/work-2.svg"><img src="img/gallery/work-2.svg" alt="Татуювання — робота Власа (заглушка 2)" width="800" height="1000" loading="lazy" decoding="async"></a></li>
+          <li><a class="gallery-item" href="img/gallery/work-3.svg"><img src="img/gallery/work-3.svg" alt="Татуювання — робота Власа (заглушка 3)" width="800" height="1000" loading="lazy" decoding="async"></a></li>
+          <li><a class="gallery-item" href="img/gallery/work-4.svg"><img src="img/gallery/work-4.svg" alt="Татуювання — робота Власа (заглушка 4)" width="800" height="1000" loading="lazy" decoding="async"></a></li>
+          <li><a class="gallery-item" href="img/gallery/work-5.svg"><img src="img/gallery/work-5.svg" alt="Татуювання — робота Власа (заглушка 5)" width="800" height="1000" loading="lazy" decoding="async"></a></li>
+          <li><a class="gallery-item" href="img/gallery/work-6.svg"><img src="img/gallery/work-6.svg" alt="Татуювання — робота Власа (заглушка 6)" width="800" height="1000" loading="lazy" decoding="async"></a></li>
+        </ul>
+      </div>
+    </section>
+
+    <!--
+      ===================== МАЙБУТНІ СЕКЦІЇ =====================
+      Розкоментуйте потрібний блок і додайте пункт у меню (<nav>).
+
+      <section class="section" id="location" aria-labelledby="location-title">
+        <div class="container">
+          <h2 class="section-title" id="location-title">Як нас знайти</h2>
+          <p>[ЗАГЛУШКА: адреса студії]</p>
+          <!- - Тут буде карта (наприклад, вбудований iframe Google Maps з loading="lazy") - ->
+        </div>
+      </section>
+
+      <section class="section" id="studio" aria-labelledby="studio-title">
+        <div class="container">
+          <h2 class="section-title" id="studio-title">Студія</h2>
+          <!- - Фото студії: можна використати таку ж розмітку, як у галереї - ->
+        </div>
+      </section>
+
+      <section class="section" id="certificates" aria-labelledby="certificates-title">
+        <div class="container">
+          <h2 class="section-title" id="certificates-title">Дипломи та сертифікати</h2>
+        </div>
+      </section>
+
+      <section class="section" id="prices" aria-labelledby="prices-title">
+        <div class="container">
+          <h2 class="section-title" id="prices-title">Ціни</h2>
+          <p>[ЗАГЛУШКА: ціни]</p>
+        </div>
+      </section>
+    -->
+
+    <!-- ===================== ЗАПИС / КОНТАКТИ ===================== -->
+    <section class="section section-contact" id="contact" aria-labelledby="contact-title">
+      <div class="container contact-inner">
+        <p class="contact-kicker">Запис</p>
+        <h2 class="contact-title" id="contact-title">Amalo <span class="accent">Tattoo</span></h2>
+
+        <!-- Адреса та телефон -->
+        <address class="contact-info">
+          <!-- ТЕСТОВІ ДАНІ (вигадані, для перегляду): замінити на справжню адресу студії -->
+          <p class="contact-address"><strong>Львів</strong>: вул. Тестова, 1</p>
+          <!-- ТЕСТОВІ ДАНІ: номер вигаданий (коду 000 не існує). Справжній формат посилання: href="tel:+380XXXXXXXXX" -->
+          <a class="contact-phone" href="#">+38 000 123 45 67</a>
+        </address>
+
+        <p class="contact-text">Напишіть у Telegram або Instagram — обговоримо ідею, розмір і дату сеансу.</p>
+        <div class="contact-buttons">
+          <!-- TODO: вставити посилання на Telegram (https://t.me/...) -->
+          <a class="btn btn-primary btn-large" href="#" rel="noopener">Telegram</a>
+          <!-- TODO: вставити посилання на Instagram (https://instagram.com/...) -->
+          <a class="btn btn-outline btn-large" href="#" rel="noopener">Instagram</a>
+        </div>
+      </div>
+    </section>
+  </main>
+
+  <!-- ===================== ФУТЕР ===================== -->
+  <footer class="site-footer">
+    <div class="container footer-inner">
+      <p class="footer-brand">AMALO TATTOO</p>
+      <ul class="footer-links">
+        <!-- TODO: ті самі посилання, що й у секції «Запис» -->
+        <li><a href="#">Telegram</a></li>
+        <li><a href="#">Instagram</a></li>
+      </ul>
+      <p class="footer-meta">Львів · © <span id="year">2026</span> Amalo Tattoo</p>
+    </div>
+  </footer>
+
+  <!-- ===================== ЛАЙТБОКС (повнорозмірне фото) ===================== -->
+  <dialog class="lightbox" id="lightbox" aria-label="Перегляд фото">
+    <button class="lightbox-btn lightbox-close" type="button" aria-label="Закрити">✕</button>
+    <button class="lightbox-btn lightbox-prev" type="button" aria-label="Попереднє фото">←</button>
+    <img class="lightbox-img" src="" alt="">
+    <button class="lightbox-btn lightbox-next" type="button" aria-label="Наступне фото">→</button>
+  </dialog>
+
+  <script src="js/main.js" defer></script>
+</body>
+</html>

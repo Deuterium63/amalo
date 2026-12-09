@@ -1,0 +1,8 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1200" height="630" viewBox="0 0 1200 630">
+  <!-- Заглушка прев'ю для соцмереж. Краще замінити на JPG 1200×630 -->
+  <rect width="1200" height="630" fill="#0a0a0a"/>
+  <path d="M700 0 L780 0 L480 630 L400 630 Z" fill="#ff2e88" opacity="0.18"/>
+  <text x="80" y="330" fill="#f2f2f2" font-family="Impact, Arial, sans-serif" font-size="140" font-weight="700" letter-spacing="4">AMALO</text>
+  <text x="80" y="460" fill="#ff2e88" font-family="Impact, Arial, sans-serif" font-size="140" font-weight="700" letter-spacing="4">TATTOO</text>
+  <text x="84" y="540" fill="#b3b3b3" font-family="Arial, sans-serif" font-size="36">Львів</text>
+</svg>

@@ -1,0 +1,8 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="800" height="1000" viewBox="0 0 800 1000">
+  <!-- Заглушка фото роботи. Замініть на реальне фото (JPG/WebP) -->
+  <rect width="800" height="1000" fill="#151515"/>
+  <path d="M0 1000 L800 560 L800 640 L0 1080 Z" fill="#ff2e88" opacity="0.12"/>
+  <rect x="40" y="40" width="720" height="920" fill="none" stroke="#ff2e88" stroke-width="4"/>
+  <text x="400" y="520" fill="#f2f2f2" font-family="Arial, sans-serif" font-size="72" font-weight="700" text-anchor="middle" letter-spacing="6">ФОТО 2</text>
+  <text x="400" y="590" fill="#b3b3b3" font-family="Arial, sans-serif" font-size="32" text-anchor="middle">заглушка</text>
+</svg>
